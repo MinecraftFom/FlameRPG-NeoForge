@@ -141,3 +141,20 @@ Artifacts are written to [build/libs/](./build/libs).
 *Adventure & RPG — delivered as one*
 
 </div>
+
+
+## Contributors
+
+<a href="https://github.com/MinecraftFom/FlameRPG-NeoForge/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=MinecraftFom/FlameRPG-NeoForge" alt="Contributors" />
+</a>
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=MinecraftFom%2FFlameRPG-NeoForge&type=timeline&logscale=&releases=&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinecraftFom/FlameRPG-NeoForge&type=timeline&theme=dark&logscale&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=MinecraftFom/FlameRPG-NeoForge&type=timeline&logscale&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinecraftFom/FlameRPG-NeoForge&type=timeline&logscale&legend=bottom-right" />
+ </picture>
+</a>
